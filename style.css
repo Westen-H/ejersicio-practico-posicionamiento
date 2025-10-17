@@ -1,0 +1,126 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: linear-gradient(to top, #dfe9f3 0%, white 100%);
+    background-size: 1000% 1000%;
+    height: 100vh;
+}
+
+
+
+
+/*#region Header*/
+
+header {
+    height: 300px;
+    position: static;
+    text-align: center;
+    background-image: url(/lay-flat-escritorio-cafe-teclado_23-2148397868.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+
+header h1 {
+    font-size: 6em;
+}
+
+/*#endregion*/
+
+/*#region Nav*/
+
+nav {
+    height: 60px;
+    width: 100%;
+    align-items: center;
+    background-image: linear-gradient(-60deg, #ff5858 0%, #f09819 100%);
+    color: white;
+    position:sticky;
+    top: 0;
+    z-index: 15;
+}
+
+nav ul {
+    width: 100%;
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav ul li {
+    display:inline-block;
+}
+
+nav ul li a{
+    padding: 10px;
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover {
+    border-radius: 8px;
+    background-color: #694f4dbf;
+}
+
+/*#endregion*/
+
+/*#region main*/
+
+main {
+    
+    padding: 20px;
+
+}
+
+img {
+    height: auto;
+    width: 100%;
+}
+
+/*#endregion*/
+
+/*#region section*/
+
+section {
+    display: block;
+    height: 600px;
+    width: 60%;
+    border: solid green;
+}
+
+/*#endregion*/
+
+/*#region aside*/
+
+aside {
+    height: auto;
+    width: 35%;
+    border: solid blue;
+    position: fixed;
+    top: 380px;
+    right: 20px;
+    padding: 20px;
+}
+
+/*#endregion*/
+
+/*#region footer*/
+
+footer {
+    height: 70px;
+    width: 100%;
+    position: fixed;
+    bottom: 0; 
+    left: 0;   
+    background-color: #333;
+    padding: 15px;
+    text-align: center;
+    color: white;
+    z-index: 5;
+}
+
+/*#endregion*/
